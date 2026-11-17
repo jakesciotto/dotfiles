@@ -150,6 +150,22 @@ gmerge() {
       && git checkout "$source"
   }
 
+_wakatime_ai_sync() {
+  local cli=$HOME/.wakatime/wakatime-cli lock=$HOME/.wakatime/ai-sync.lock
+  [[ -x $cli ]] || return 0
+  local -a fresh=( $lock(N.ms-120) )
+  (( ${#fresh} )) && return 0
+  : >| $lock
+  (
+    zsystem flock -t 0 $lock 2>/dev/null || exit 0
+    $cli --sync-ai-activity --plugin 'zsh-ai-sync/1.0.0' &>/dev/null
+  ) &!
+}
+
+zmodload zsh/system
+autoload -Uz add-zsh-hook
+add-zsh-hook precmd _wakatime_ai_sync
+
 # ----------------------------------------
 # :: 4. OS + host layers
 # ----------------------------------------
