@@ -1,4 +1,4 @@
-# Homebrew manifest for the Macs (m5pro, m4max). install.sh does not run it.
+# Homebrew manifest for the Macs (m5pro, m5max). install.sh does not run it.
 #   brew bundle --file ~/github/dotfiles/Brewfile          install what is missing
 #   brew bundle check --file ~/github/dotfiles/Brewfile    report only
 # Installed outside brew on the current Macs: iTerm2, Sublime Text.

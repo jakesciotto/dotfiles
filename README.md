@@ -1,6 +1,6 @@
 # dotfiles
 
-Shared shell and git config for the four-box fleet: `m5pro` and `m4max` (macOS), `vinelab` and `fedora` (Linux). All zsh.
+Shared shell and git config for the four-box fleet: `m5pro` and `m5max` (macOS), `vinelab` and `fedora` (Linux). All zsh.
 
 `install.sh` symlinks everything into `$HOME` (idempotent; a real file at a target is backed up to `<name>.pre-dotfiles`). Files that support `~/.config` live there instead, to keep `$HOME` less crowded.
 
@@ -29,7 +29,7 @@ git clone https://github.com/jakesciotto/dotfiles ~/github/dotfiles
 
 ## Fleet identity and prompt
 
-Each box shows its fleet name in the prompt, in its own color: `m5pro` 212, `m4max` 39, `vinelab` 120, `fedora` 196. The name comes from `host.name` in `~/.claude/settings.local.json` (a real file on each box, in no repo), because hostnames are DHCP-unreliable on the Macs. Fallback is `$HOST`.
+Each box shows its fleet name in the prompt, in its own color: `m5pro` 212, `m5max` 39, `vinelab` 120, `fedora` 196. The name comes from `host.name` in `~/.claude/settings.local.json` (a real file on each box, in no repo), because hostnames are DHCP-unreliable on the Macs. Fallback is `$HOST`.
 
 ## Git identity notes
 
