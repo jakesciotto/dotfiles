@@ -25,7 +25,6 @@ git clone https://github.com/jakesciotto/dotfiles ~/github/dotfiles
 - `Brewfile` -- mac only; `brew bundle --file ~/github/dotfiles/Brewfile`. `install.sh` does not run it.
 - `scripts/preview-dir-colors.sh` -- prints every `config/dircolors` rule in its own color
 - `config/claude/statusline-usage.py` -- the Claude Code status line. Each box runs it from here through its own `~/.claude/settings.json`. Every other part of the Claude Code setup lives in the private `agent-kit` repo (the `kit` plugin) and in each box's real `~/.claude` files.
-- `archive/` -- not deployed, historical reference
 
 ## Fleet identity and prompt
 
