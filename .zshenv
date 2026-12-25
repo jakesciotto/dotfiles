@@ -8,7 +8,7 @@
 if [[ -e ~/.config/agent-kit/otlp-endpoint ]]; then
   _otlp=$(head -1 ~/.config/agent-kit/otlp-endpoint 2>/dev/null)
 else
-  _otlp=http://vinelab:4317
+  _otlp=http://fedora:4317
 fi
 [[ -n $_otlp ]] && export OTEL_EXPORTER_OTLP_ENDPOINT=$_otlp
 unset _otlp
